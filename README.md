@@ -11,7 +11,7 @@ Portfolio of Andrew Schell, Seattle, WA. Live site: https://datatalking.github.i
 
 ## What I do
 
-Technical Data Architect and senior software engineer with 11 years on data-heavy products. Strongest where the database is the product: schema design, SQL performance, ETL and migrations, and the application code on top.
+Technical Data Architect and senior software engineer with 12 years in tech on data-heavy products. Strongest where the database is the product: schema design, SQL performance, ETL and migrations, and the application code on top.
 
 - **Databases:** MySQL, PostgreSQL, SQL Server, SQLite, BigQuery. Query tuning, indexes, transactions, constraints, triggers, views.
 - **Backend:** Python (OOP, pytest/unittest, scripting), REST/API integrations, AWS (S3, RDS, Glacier, pipelines).
