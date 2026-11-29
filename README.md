@@ -1,7 +1,7 @@
 ```
 ╔══════════════════════════════════════════════════════════════╗
-║   ANDREW SCHELL  ·  SENIOR SOFTWARE ENGINEER                 ║
-║   Data-heavy backends · MySQL · Python · Shipping features   ║
+║   ANDREW SCHELL  ·  TECHNICAL DATA ARCHITECT                 ║
+║   Senior Software Engineer · MySQL · Python · GPU systems    ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
@@ -11,13 +11,14 @@ Portfolio of Andrew Schell, Seattle, WA. Live site: https://datatalking.github.i
 
 ## What I do
 
-Senior software engineer who ships features and clears backlogs on data-heavy products. Strongest where the database is the product: schema design, SQL performance, ETL and migrations, and the application code on top.
+Technical Data Architect and senior software engineer with 11 years on data-heavy products. Strongest where the database is the product: schema design, SQL performance, ETL and migrations, and the application code on top.
 
 - **Databases:** MySQL, PostgreSQL, SQL Server, SQLite, BigQuery. Query tuning, indexes, transactions, constraints, triggers, views.
 - **Backend:** Python (OOP, pytest/unittest, scripting), REST/API integrations, AWS (S3, RDS, Glacier, pipelines).
 - **Data pipelines and migrations:** multi-source ETL, legacy-to-unified migrations (GIS, CRM, billing, HIPAA records), automated backups.
 - **Engineering practice:** Git, tests first, code review, release hygiene, documentation.
-- **Product sense:** 19 years working with CEOs and stakeholders to turn analytics into shipped features.
+- **Distributed and GPU systems:** on-prem microservices installed in 3 states, privately hosted GPU inference for custom LLMs; IBM Cloud, Oracle, Cloudflare.
+- **Leadership:** led remote dev teams of three and five; works directly with CEOs and stakeholders.
 
 ## Selected work
 
