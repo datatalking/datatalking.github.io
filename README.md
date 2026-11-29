@@ -1,43 +1,47 @@
-Check out the minimal portfolio at https://chriskhanhtran.github.io/minimal-portfolio
+```
+╔══════════════════════════════════════════════════════════════╗
+║   ANDREW SCHELL  ·  SENIOR SOFTWARE ENGINEER                 ║
+║   Data-heavy backends · MySQL · Python · Shipping features   ║
+╚══════════════════════════════════════════════════════════════╝
+```
 
+# datatalking.github.io
 
-# Datatalking Portfolio
+Portfolio of Andrew Schell, Seattle, WA. Live site: https://datatalking.github.io
 
+## What I do
 
+Senior software engineer who ships features and clears backlogs on data-heavy products. Strongest where the database is the product: schema design, SQL performance, ETL and migrations, and the application code on top.
 
-## Documentation
+- **Databases:** MySQL, PostgreSQL, SQL Server, SQLite, BigQuery. Query tuning, indexes, transactions, constraints, triggers, views.
+- **Backend:** Python (OOP, pytest/unittest, scripting), REST/API integrations, AWS (S3, RDS, Glacier, pipelines).
+- **Data pipelines and migrations:** multi-source ETL, legacy-to-unified migrations (GIS, CRM, billing, HIPAA records), automated backups.
+- **Engineering practice:** Git, tests first, code review, release hygiene, documentation.
+- **Product sense:** 19 years working with CEOs and stakeholders to turn analytics into shipped features.
 
-Full documentation available at [https://datatalking.github.io/minimal-portfolio/](https://datatalking.github.io/minimal-portfolio/README.md)
-[Root Graphic](https://www.ssw.com.au/rules/static/a0ab02029b52491fac45b6b3d8b1544a/a77ef/structure-github-good.jpg)
+## Selected work
 
-![alt text](https://github.com/datatalking/Portfolio-datatalking/images/structure-github-good.jpg?raw=true)
-root-
+| Project | What it shows |
+|---|---|
+| Unified GIS database migration | Consolidated three legacy systems into one scalable architecture |
+| Multi-office ETL + AWS backup (Green Drop Garage) | Central DB across offices, CRM/billing/tax migration, Glacier backups |
+| HIPAA records migration to Salesforce (PSS) | 10,000+ records moved and tested via Python on AWS |
+| Python backend refactor (LifeSpan Bioscience) | Weekly update cut from 9 hours to 2, with unit tests and version control |
+| mstables / python-constants contributions | Open-source SQL automation and a Python 3.7 TOX.ini fix |
+| Recruiterless.ai (BERT NLP) | Resume-scoring product; AWS pipeline, team of five |
 
-## Features
+Details are on the [portfolio page](https://datatalking.github.io).
 
+## Stack
 
+Python · SQL · MySQL · AWS · Git · Tableau/Power BI · Jekyll (this site)
 
-## Command Line Usage
+## Contact
 
+[LinkedIn](https://www.linkedin.com/in/andrewschell/) · [GitHub](https://github.com/datatalking) · [Resume](pdf/resume.pdf)
 
+## Running this site locally
 
-## Python Usage
-
-
-
-## PyCharm Usage
-
-
-
-## Installation
-
-
-
-## Known Issues and Limitations
-
-* Password protected notes are not supported; unlocked password-protected notes can be accessed but locked notes cannot
-* Notes containing tags (#tagname) can be read but the tags will be stripped from the body of the note
-* Tags cannot be added to notes and will show up as plaintext if added manually with macnotesapp
-* Currently, only notes in top-level folders are accessible to `macnotesapp` (#4)
-* Attachments are not currently handled and will be ignored (#15)
-* The title style is not correctly set (#13)
+```bash
+bundle exec jekyll serve
+```
